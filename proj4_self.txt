@@ -1,0 +1,78 @@
+
+            COP5570 Project No. 4 Self Grading Sheet
+
+
+Name: Joel Bustamante                              FSU login: jsb21j
+
+----------------------------------------------------------------------------
+
+1. register (5)
+                                     5                 
+
+2. exit, quit (2)
+                                     2     
+
+3. tell (5)
+                                     5                 
+
+4. shout (5)
+                                     5    
+
+5. help, ? (2)
+                                     2                 
+
+6. who (5)
+                                     5            
+
+7. stats (5)
+                                     5               
+
+8. block, unblock (5)
+                                     5                 
+
+9. quiet, nonquiet (5)
+                                     5                 
+
+10. listmail (5)
+                                      5                 
+
+11. mail/readmail (5)
+                                      5                 
+12. deletemail (5)
+                                      5                 
+
+13. match (5)
+                                      5                 
+
+14. observe, unobserve (5)
+                                      5                 
+
+15. resign (5)
+                                      5                 
+
+16. game (5)
+                                      5                 
+
+17. kibitz ('), refresh (5)
+                                      5                 
+
+18. game play (move, time) (10)
+                                     10                 
+19. info, passwd (5)
+                                      5                 
+
+20. overall (disconnect, everything combined) (6)
+                                      6                 
+
+21. demo and README, makefile etc (5) 
+                                      5
+                                                      
+
+22. unknown error / unimplemented feature penalty removed
+                                    N/A                   
+
+23. compiler warning (-5 each)
+                                                       
+
+Final Grade
+                                    100
